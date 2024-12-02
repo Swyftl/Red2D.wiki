@@ -1,3 +1,7 @@
+# Overview
+This tutorial will bring you through the standard starting point of using the engine. By getting a window, with a white background, and teaching you to get the main window working and what each part does.
+
+# Tutorial
 The first thing to do is import the library.
 ``` python
 import Red2D
