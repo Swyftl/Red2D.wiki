@@ -5,4 +5,6 @@ Welcome to the Red2D wiki!
 
 [Rendering Items](https://github.com/Swyftl/Red2D/wiki/Rendering-Items)
 
+[Player Input](https://github.com/Swyftl/Red2D/wiki/Player-Input)
+
 # Useful Pages
